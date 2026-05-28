@@ -6,7 +6,6 @@ import org.testng.Assert;
 
 import base.BaseTest;
 import io.cucumber.java.en.And;
-import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
@@ -46,7 +45,8 @@ public class LoginSauceM8 extends BaseTest{
 	@Then("she should not redirect to homepage")
 	public void she_should_not_redirect_to_homepage() {
 		boolean status = driver.getCurrentUrl().contains("inventory");
-		Assert.assertFalse(status);		
+		Assert.assertFalse(status);	
+		System.out.println(" commit by dev");
 	}
 
 //	@And("browser should be closed for her")
